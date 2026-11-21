@@ -1,5 +1,7 @@
 # Sales Achievement Tracker
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Track achievement % vs target over months -> per-month %, best / worst month, trend, and an on-pace projection for the current month.
 
 ## Run
